@@ -1,5 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv/
 venv/
+
+# Datasets and trained weights (too large for git)
 dataset/
 runs/
-__pycache__/
+weights/
 *.pt
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
